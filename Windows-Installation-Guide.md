@@ -1,0 +1,24 @@
+Windows has been supported since Yazi v0.1.4, but it's still in the early stage, so if you encounter any bugs, please file an issue.
+
+
+## Requirements
+
+Yazi relies on `file(1)` to detect the `mime-type` of the file, and the easiest and most reliable way to get it on Windows is to install Git:
+
+1. Download Git from https://git-scm.com/download/win 
+2. Append `C:\Program Files\Git\usr\bin` to the `PATH` environment variable, note that depends on your Git installation path.
+
+## Additional
+
+If you want to take the experience a step further, you can use `winget` to install the following dependencies:
+
+```
+winget install "The Unarchiver" jqlang.jq sharkdp.fd BurntSushi.ripgrep.GNU junegunn.fzf ajeetdsouza.zoxide 
+```
+
+For `unar`, `poppler`, you need to download and install them manually:
+
+- https://theunarchiver.com/command-line
+- https://github.com/oschwartz10612/poppler-windows
+
+and make sure they are available on the command line to call.
