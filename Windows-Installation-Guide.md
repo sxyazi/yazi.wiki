@@ -17,7 +17,7 @@ Download Yazi binary from: https://github.com/sxyazi/yazi/releases
 If you want to take the experience a step further, you can use `winget` to install the following dependencies:
 
 ```powershell
-winget install "The Unarchiver" jqlang.jq sharkdp.fd BurntSushi.ripgrep.GNU junegunn.fzf ajeetdsouza.zoxide 
+winget install jqlang.jq sharkdp.fd BurntSushi.ripgrep.GNU junegunn.fzf ajeetdsouza.zoxide 
 ```
 
 For `unar`, `poppler`, you need to download and install them manually:
