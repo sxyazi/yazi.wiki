@@ -26,3 +26,7 @@ For `unar`, `poppler`, you need to download and install them manually:
 - https://github.com/oschwartz10612/poppler-windows
 
 and make sure they are available on the command line to call.
+
+## Image Preview
+
+Currently, only two terminal on Windows, WezTerm and Mintty (Git Bash), support images, and [Yazi has adapted them](https://github.com/sxyazi/yazi#image-preview) to work right out of the box!
