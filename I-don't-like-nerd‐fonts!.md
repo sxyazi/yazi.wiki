@@ -1,4 +1,4 @@
-Yazi has `nerd-fonts` enabled by default, because it looks really cool.
+Yazi has `nerd-fonts` enabled by default, it looks really cool!
 
 If you don't want to use it and want things to be calm, sure, you can modify these icons as much as you want in `theme.toml`:
 
