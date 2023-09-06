@@ -10,7 +10,11 @@ Yazi relies on `file(1)` to detect the `mime-type` of the file, and the easiest 
 
 ## Installation
 
-Download Yazi binary from: https://github.com/sxyazi/yazi/releases
+```powershell
+scoop install yazi
+```
+
+Or download Yazi binary from: https://github.com/sxyazi/yazi/releases
 
 ## Additional
 
