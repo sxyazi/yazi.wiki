@@ -16,6 +16,10 @@ scoop install yazi
 
 Or download Yazi binary from: https://github.com/sxyazi/yazi/releases
 
+## Configuration
+
+You can copy [the preset configs](https://github.com/sxyazi/yazi/tree/main/config/preset) as `C:\Users\YourName\AppData\Roaming\yazi\config` to use your own configs on Windows.
+
 ## Additional
 
 If you want to take the experience a step further, you can use `winget` to install the following dependencies:
