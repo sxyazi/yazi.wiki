@@ -1,8 +1,10 @@
-To enable Yazi's image preview to work correctly in tmux, add the following 2 options to your `tmux.conf`:
+To enable Yazi's image preview to work correctly in tmux, add the following 3 options to your `tmux.conf`:
 
 ```bash
 set -g allow-passthrough on
-set -ga update-environment TERM TERM_PROGRAM
+
+set -ga update-environment TERM
+set -ga update-environment TERM_PROGRAM
 ```
 
 Then restart tmux (important):
