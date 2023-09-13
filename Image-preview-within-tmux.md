@@ -3,8 +3,7 @@ To enable Yazi's image preview to work correctly in tmux, add the following 3 op
 ```bash
 set -g allow-passthrough on
 
-set -g update-environment TERM
-set -g update-environment TERM_PROGRAM
+set -ga update-environment TERM TERM_PROGRAM
 ```
 
 Then restart tmux (important):
