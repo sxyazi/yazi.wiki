@@ -8,7 +8,7 @@ Yazi relies on `file(1)` to detect the `mime-type` of the file, and the easiest 
 1. Download Git from https://git-scm.com/download/win 
 2. Append `C:\Program Files\Git\usr\bin` to the `PATH` environment variable, note that depends on your Git installation path.
 
-This is currently the only method we recommend. We do not recommend `scoop install file`, since Scoop's `file` cannot handle Unicode file names properly, such as `pexels-oliver-sjöström-1433052.jpg`.
+This is currently the only method we recommend. We do NOT recommend `scoop install file`, since Scoop's `file` cannot handle Unicode file names properly, such as `pexels-oliver-sjöström-1433052.jpg`.
 
 ## Installation
 
