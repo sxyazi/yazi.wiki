@@ -20,7 +20,7 @@ Or download Yazi binary from: https://github.com/sxyazi/yazi/releases
 
 ## Configuration
 
-You can copy [the preset configs](https://github.com/sxyazi/yazi/tree/main/config/preset) as `C:\Users\YourName\AppData\Roaming\yazi\config` to use your own configs on Windows.
+You can copy [the preset configs](https://github.com/sxyazi/yazi/tree/main/yazi-config/preset) as `C:\Users\YourName\AppData\Roaming\yazi\config` to use your own configs on Windows.
 
 ## Additional
 
