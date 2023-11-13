@@ -16,7 +16,7 @@ This is currently the only method we recommend. We do NOT recommend `scoop insta
 scoop install yazi
 ```
 
-Or download Yazi binary from: https://github.com/sxyazi/yazi/releases
+Yazi of Scoop is maintained by community contributors, and may not always be the latest. You may need to check and download the latest binary from: https://github.com/sxyazi/yazi/releases
 
 ## Configuration
 
