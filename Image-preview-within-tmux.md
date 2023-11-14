@@ -14,5 +14,3 @@ tmux kill-server && tmux || tmux
 ```
 
 Now you should be able to enjoy with the image preview.
-
-Note: If you're using Kitty, it's not recommended to use it with tmux, as it may not quite work for the image preview.
