@@ -5,7 +5,7 @@ Windows has been supported since Yazi v0.1.4, but it's still in the early stage,
 
 Yazi relies on `file(1)` to detect the `mime-type` of the file, and the easiest and most reliable way to get it on Windows is to install Git for Windows and use the `file(1)` that comes with it.
 
-1. Install Git for Windows by running the installer from here: https://git-scm.com/download/win, or install it with scoop with `scoop install git`.
+1. Install Git for Windows by running the installer from here: https://git-scm.com/download/win, or through your package manager of choice.
 2. To allow Yazi to find `file(1)`, add the Git for Windows `/usr/bin/` directory to the Windows path (not the `bash` path). Git for Windows' `/usr/bin/` directory differs depending on how you installed Git.
 
  - If you installed Git with the installer, add `C:\Program Files\Git\usr\bin` to the Windows path. Again, note that this directory depends on where you installed Git.
